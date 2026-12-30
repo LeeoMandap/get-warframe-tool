@@ -233,4 +233,4 @@ simply how these tools work in practice.
 
 ---
 
-*get-warframe-tool · Updated 2026-12-29 · Shared under the MIT License*
+*get-warframe-tool · Updated 2026-12-30 · Shared under the MIT License*
